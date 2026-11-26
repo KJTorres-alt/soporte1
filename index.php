@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Envío de incidencias - DPL Canarias</title>
+  <title>Envío de incidencias - DPL Canarias v1.1 </title>
   <link rel="stylesheet" href="/css/estilo.css?v=3">
 </head>
 <body class="pagina_formulario">
