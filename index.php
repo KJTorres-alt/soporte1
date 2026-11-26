@@ -13,7 +13,7 @@
         <img class="logo_formulario" src="/img/logo.png" width="112" height="112" alt="DPL Canarias">
         <div>
           <p class="nombre_servicio">Soporte técnico</p>
-          <h1 id="titulo_formulario" class="txt_h1">Envío de incidencias</h1>
+          <h1 id="titulo_formulario" class="txt_h1">Envío de incidencias v1.1</h1>
           <p class="texto_intro">Completa los datos para registrar y enviar el aviso.</p>
         </div>
       </header>
